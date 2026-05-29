@@ -1,0 +1,5 @@
+google-cloud-aiplatform[evaluation,agent_engines]>=1.112.0
+pandas>=2.0.0
+plotly>=5.18.0
+ipython>=8.0.0
+google-auth>=2.0.0
